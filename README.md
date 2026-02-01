@@ -2,11 +2,16 @@
 
 A minimal but functional **[Forth](https://en.wikipedia.org/wiki/Forth_(programming_language))** interpreter implementation in C, featuring stack operations, word definitions, control flow, variables, and constants.
 
-## Building
+## Building and Running
 
 ```bash
 gcc -o forth forth.c
+
 ./forth
+
+or
+
+./forth < file.f
 ```
 
 ## Features
